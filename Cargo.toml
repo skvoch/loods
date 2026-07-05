@@ -1,0 +1,16 @@
+[package]
+name = "loods"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+crossterm = "0.29"
+futures = "0.3"
+
+kube = { version = "4", features = ["runtime", "derive"] }
+k8s-openapi = { version = "0.28", features = ["v1_32"] }
+
+ratatui = "0.30"
+
+tokio = { version = "1", features = ["full"] }
